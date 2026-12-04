@@ -7,11 +7,6 @@ File Name                 Class      Layout    Document Label
 content/a93a2fe54b336.md  PLOT       NOTE      故事线索
 content/3cd2bc0f3f220.md  PLOT       NOTE      世界规则
 content/f88a79fa8fea6.md  PLOT       NOTE      第一卷城堡篇
-content/d4b5730be74b2.md  PLOT       NOTE      第六次人魔大战后
-content/787f5fb9aaf72.md  PLOT       NOTE      布拉达告密
-content/05a3b6b383333.md  PLOT       NOTE      雅尔芙被绊倒
-content/d9a91ca2e3839.md  PLOT       NOTE      达尔遇见爱莎
-content/3661687cd4370.md  PLOT       NOTE      第六次魔人大战
 content/716a78b0407f9.md  OBJECT     NOTE      魔法元素
 content/36a501374a037.md  OBJECT     NOTE      Job
 content/e46c5f96346ce.md  OBJECT     NOTE      武功与诅咒
@@ -80,3 +75,8 @@ content/8a201382648e0.md  TRASH      NOTE      索罗夫
 content/a86289d0715d0.md  TRASH      NOTE      城名
 content/f3c6707bfa667.md  TRASH      NOTE      魔王
 content/245c8a921a4bc.md  TRASH      NOTE      重要配角
+content/787f5fb9aaf72.md  TRASH      NOTE      布拉达告密
+content/d4b5730be74b2.md  TRASH      NOTE      第六次人魔大战后
+content/05a3b6b383333.md  TRASH      NOTE      雅尔芙被绊倒
+content/d9a91ca2e3839.md  TRASH      NOTE      达尔遇见爱莎
+content/3661687cd4370.md  TRASH      NOTE      第六次魔人大战

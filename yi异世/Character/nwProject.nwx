@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-11-27 16:54:06">
-  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="122" autoCount="1825" editTime="1331349" indexRevision="1213">
+<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-12-04 16:58:21">
+  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="126" autoCount="2039" editTime="1357237" indexRevision="1707">
     <name>YIshijie</name>
     <author />
   </project>
@@ -9,7 +9,7 @@
     <language>en_US</language>
     <spellChecking auto="no">None</spellChecking>
     <projectTarget date="None" last="0" mode="words">0</projectTarget>
-    <dailyTarget auto="no" last="0" date="2026-11-27">0</dailyTarget>
+    <dailyTarget auto="no" last="0" date="2026-12-04">0</dailyTarget>
     <targetSkipRoots />
     <lastHandle>
       <entry key="editor">f88a79fa8fea6</entry>
@@ -31,7 +31,7 @@
       <entry key="i1969a5" count="0" color="purple" shape="BLOCK_4">Main</entry>
     </importance>
   </settings>
-  <content items="96" novelWords="68" notesWords="886" novelChars="830" notesChars="9602">
+  <content items="96" novelWords="68" notesWords="906" novelChars="830" notesChars="10313">
     <item handle="e6821628afafd" parent="None" root="e6821628afafd" order="0" type="ROOT" class="NOVEL">
       <meta expanded="no" />
       <name status="s0caabc" import="id255c4">Novel</name>
@@ -53,7 +53,7 @@
       <name status="s0caabc" import="id255c4">场景</name>
     </item>
     <item handle="f88a79fa8fea6" parent="1a1234550a869" root="c8e5ef1dfe437" order="0" type="FILE" class="PLOT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="835" wordCount="44" paraCount="14" cursorPos="848" />
+      <meta expanded="no" heading="H1" charCount="1546" wordCount="64" paraCount="17" cursorPos="751" />
       <name status="s0caabc" import="id255c4" active="yes">第一卷城堡篇</name>
     </item>
     <item handle="5d686a8473f34" parent="None" root="5d686a8473f34" order="2" type="ROOT" class="OBJECT">
