@@ -7,6 +7,7 @@ File Name                 Class      Layout    Document Label
 content/a93a2fe54b336.md  PLOT       NOTE      故事线索
 content/3cd2bc0f3f220.md  PLOT       NOTE      世界规则
 content/f88a79fa8fea6.md  PLOT       NOTE      第一卷城堡篇
+content/01a0b0ec5251a.md  PLOT       NOTE      第二卷城市
 content/716a78b0407f9.md  OBJECT     NOTE      魔法元素
 content/36a501374a037.md  OBJECT     NOTE      Job
 content/e46c5f96346ce.md  OBJECT     NOTE      武功与诅咒
@@ -48,6 +49,7 @@ content/fbc3340b65760.md  CHARACTER  NOTE      洛丹克堡
 content/c3081fd9b1e1b.md  CHARACTER  NOTE      苏摩镇
 content/42f2126091f16.md  CHARACTER  NOTE      王都夏尔城
 content/5bc655a9d34cd.md  CHARACTER  NOTE      黑沙荒原
+content/aa0ad0335384e.md  CHARACTER  NOTE      望达村
 content/a826503f1fe6d.md  CHARACTER  NOTE      魔怪
 content/b2a370ce262b0.md  CHARACTER  NOTE      罗司城
 content/1b36cba46fc4b.md  CHARACTER  NOTE      芬金莱尼城

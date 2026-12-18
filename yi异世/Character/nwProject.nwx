@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-12-04 16:58:21">
-  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="126" autoCount="2039" editTime="1357237" indexRevision="1707">
+<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-12-18 16:38:22">
+  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="132" autoCount="3033" editTime="1476819" indexRevision="3759">
     <name>YIshijie</name>
     <author />
   </project>
@@ -9,7 +9,7 @@
     <language>en_US</language>
     <spellChecking auto="no">None</spellChecking>
     <projectTarget date="None" last="0" mode="words">0</projectTarget>
-    <dailyTarget auto="no" last="0" date="2026-12-04">0</dailyTarget>
+    <dailyTarget auto="no" last="0" date="2026-12-18">0</dailyTarget>
     <targetSkipRoots />
     <lastHandle>
       <entry key="editor">f88a79fa8fea6</entry>
@@ -25,13 +25,13 @@
       <entry key="s2032ea" count="0" color="green" shape="STAR">Finished</entry>
     </status>
     <importance>
-      <entry key="id255c4" count="94" color="purple" shape="SQUARE">New</entry>
+      <entry key="id255c4" count="96" color="purple" shape="SQUARE">New</entry>
       <entry key="i9b84ff" count="0" color="purple" shape="BLOCK_2">Minor</entry>
       <entry key="ia354df" count="0" color="purple" shape="BLOCK_3">Major</entry>
       <entry key="i1969a5" count="0" color="purple" shape="BLOCK_4">Main</entry>
     </importance>
   </settings>
-  <content items="96" novelWords="68" notesWords="906" novelChars="830" notesChars="10313">
+  <content items="98" novelWords="68" notesWords="938" novelChars="830" notesChars="11640">
     <item handle="e6821628afafd" parent="None" root="e6821628afafd" order="0" type="ROOT" class="NOVEL">
       <meta expanded="no" />
       <name status="s0caabc" import="id255c4">Novel</name>
@@ -41,7 +41,7 @@
       <name status="s0caabc" import="id255c4">Plot</name>
     </item>
     <item handle="a93a2fe54b336" parent="c8e5ef1dfe437" root="c8e5ef1dfe437" order="0" type="FILE" class="PLOT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="220" wordCount="17" paraCount="3" cursorPos="2" />
+      <meta expanded="no" heading="H1" charCount="362" wordCount="17" paraCount="5" cursorPos="181" />
       <name status="s0caabc" import="id255c4" active="yes">故事线索</name>
     </item>
     <item handle="3cd2bc0f3f220" parent="c8e5ef1dfe437" root="c8e5ef1dfe437" order="1" type="FILE" class="PLOT" layout="NOTE">
@@ -53,8 +53,12 @@
       <name status="s0caabc" import="id255c4">场景</name>
     </item>
     <item handle="f88a79fa8fea6" parent="1a1234550a869" root="c8e5ef1dfe437" order="0" type="FILE" class="PLOT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="1546" wordCount="64" paraCount="17" cursorPos="751" />
+      <meta expanded="no" heading="H1" charCount="1560" wordCount="66" paraCount="19" cursorPos="756" />
       <name status="s0caabc" import="id255c4" active="yes">第一卷城堡篇</name>
+    </item>
+    <item handle="01a0b0ec5251a" parent="1a1234550a869" root="c8e5ef1dfe437" order="1" type="FILE" class="PLOT" layout="NOTE">
+      <meta expanded="no" heading="H1" charCount="806" wordCount="29" paraCount="12" cursorPos="111" />
+      <name status="s0caabc" import="id255c4" active="yes">第二卷城市</name>
     </item>
     <item handle="5d686a8473f34" parent="None" root="5d686a8473f34" order="2" type="ROOT" class="OBJECT">
       <meta expanded="yes" />
@@ -69,7 +73,7 @@
       <name status="s0caabc" import="id255c4" active="yes">Job</name>
     </item>
     <item handle="e46c5f96346ce" parent="5d686a8473f34" root="5d686a8473f34" order="1" type="FILE" class="OBJECT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="2259" wordCount="166" paraCount="51" cursorPos="3117" />
+      <meta expanded="no" heading="H1" charCount="2406" wordCount="176" paraCount="55" cursorPos="3399" />
       <name status="s0caabc" import="id255c4" active="yes">武功与诅咒</name>
     </item>
     <item handle="3424ddb15ee0d" parent="5d686a8473f34" root="5d686a8473f34" order="2" type="FILE" class="OBJECT" layout="NOTE">
@@ -89,7 +93,7 @@
       <name status="s0caabc" import="id255c4" active="yes">国家建制</name>
     </item>
     <item handle="12236a335e948" parent="5d686a8473f34" root="5d686a8473f34" order="6" type="FILE" class="OBJECT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="180" wordCount="22" paraCount="7" cursorPos="54" />
+      <meta expanded="no" heading="H1" charCount="221" wordCount="24" paraCount="8" cursorPos="336" />
       <name status="s0caabc" import="id255c4" active="yes">物品</name>
     </item>
     <item handle="4fb9b628f1caa" parent="5d686a8473f34" root="5d686a8473f34" order="7" type="FILE" class="OBJECT" layout="NOTE">
@@ -109,7 +113,7 @@
       <name status="s0caabc" import="id255c4">Characters</name>
     </item>
     <item handle="d17553bdc1c16" parent="c553ac08a5d77" root="c553ac08a5d77" order="0" type="FILE" class="CHARACTER" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="611" wordCount="40" paraCount="11" cursorPos="67" />
+      <meta expanded="no" heading="H1" charCount="719" wordCount="26" paraCount="10" cursorPos="646" />
       <name status="s0caabc" import="id255c4" active="yes">主配角</name>
     </item>
     <item handle="b7996b9acf7b2" parent="c553ac08a5d77" root="c553ac08a5d77" order="1" type="FILE" class="CHARACTER" layout="NOTE">
@@ -125,7 +129,7 @@
       <name status="s0caabc" import="id255c4" active="yes">猎人协会</name>
     </item>
     <item handle="e51bd04000171" parent="c553ac08a5d77" root="c553ac08a5d77" order="4" type="FOLDER" class="CHARACTER">
-      <meta expanded="yes" />
+      <meta expanded="no" />
       <name status="s0caabc" import="id255c4">神圣联邦共和国</name>
     </item>
     <item handle="506e20bff03d7" parent="e51bd04000171" root="c553ac08a5d77" order="0" type="FILE" class="CHARACTER" layout="NOTE">
@@ -141,7 +145,7 @@
       <name status="s0caabc" import="id255c4" active="yes">光明圣教</name>
     </item>
     <item handle="109bab5028b4a" parent="c553ac08a5d77" root="c553ac08a5d77" order="5" type="FOLDER" class="CHARACTER">
-      <meta expanded="yes" />
+      <meta expanded="no" />
       <name status="s0caabc" import="id255c4">洛斯伦王国</name>
     </item>
     <item handle="7cd0e7348c01d" parent="109bab5028b4a" root="c553ac08a5d77" order="0" type="FILE" class="CHARACTER" layout="NOTE">
@@ -244,6 +248,10 @@
       <meta expanded="no" heading="H1" charCount="11" wordCount="2" paraCount="1" cursorPos="25" />
       <name status="s0caabc" import="id255c4" active="yes">黑沙荒原</name>
     </item>
+    <item handle="aa0ad0335384e" parent="5ec47600d259b" root="c553ac08a5d77" order="12" type="FILE" class="CHARACTER" layout="NOTE">
+      <meta expanded="no" heading="H1" charCount="69" wordCount="3" paraCount="1" cursorPos="73" />
+      <name status="s0caabc" import="id255c4" active="yes">望达村</name>
+    </item>
     <item handle="a826503f1fe6d" parent="109bab5028b4a" root="c553ac08a5d77" order="12" type="FILE" class="CHARACTER" layout="NOTE">
       <meta expanded="no" heading="H1" charCount="246" wordCount="14" paraCount="1" cursorPos="202" />
       <name status="s0caabc" import="id255c4" active="yes">魔怪</name>
@@ -257,7 +265,7 @@
       <name status="s0caabc" import="id255c4" active="yes">芬金莱尼城</name>
     </item>
     <item handle="76a7d0ccbe076" parent="c553ac08a5d77" root="c553ac08a5d77" order="6" type="FOLDER" class="CHARACTER">
-      <meta expanded="yes" />
+      <meta expanded="no" />
       <name status="s0caabc" import="id255c4">北蒙帝国</name>
     </item>
     <item handle="506a7454a22f2" parent="76a7d0ccbe076" root="c553ac08a5d77" order="0" type="FILE" class="CHARACTER" layout="NOTE">
@@ -273,7 +281,7 @@
       <name status="s0caabc" import="id255c4" active="yes">重要人物</name>
     </item>
     <item handle="dc72e59abbb2e" parent="c553ac08a5d77" root="c553ac08a5d77" order="7" type="FOLDER" class="CHARACTER">
-      <meta expanded="yes" />
+      <meta expanded="no" />
       <name status="s0caabc" import="id255c4">神界</name>
     </item>
     <item handle="9b54da811797f" parent="dc72e59abbb2e" root="c553ac08a5d77" order="0" type="FILE" class="CHARACTER" layout="NOTE">

@@ -1,8 +1,8 @@
 {
   "novelWriter.meta": {
     "version": "0x260203f0",
-    "timestamp": "2026-12-04 16:58:21",
-    "revision": 1707
+    "timestamp": "2026-12-17 15:21:41",
+    "revision": 3372
   },
   "novelWriter.tagsIndex": {
     "\u4f9d\u514b\u8fbe\u5c14": {"name": "\u4f9d\u514b\u8fbe\u5c14", "display": "\u4f9d\u514b\u8fbe\u5c14", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
@@ -10,7 +10,6 @@
     "\u6bd4\u8fbe": {"name": "\u6bd4\u8fbe", "display": "\u6bd4\u8fbe", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
     "\u514b\u62c9": {"name": "\u514b\u62c9", "display": "\u514b\u62c9", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
     "\u80af\u7279": {"name": "\u80af\u7279", "display": "\u80af\u7279", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
-    "\u963f\u4f11": {"name": "\u963f\u4f11", "display": "\u963f\u4f11", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
     "\u6f06\u9ed1\u7384\u6c14": {"name": "\u6f06\u9ed1\u7384\u6c14", "display": "\u62f3\u5982\u9ed1\u94c1", "handle": "e46c5f96346ce", "heading": "T0002", "class": "OBJECT"},
     "\u5317\u8499\u96ea\u8c61\u529f": {"name": "\u5317\u8499\u96ea\u8c61\u529f", "display": "\u8033\uff0c\u7259\uff0c\u8e44\uff0c\u5634\uff0c\u5c3e\uff0c\u76ae\u3002", "handle": "e46c5f96346ce", "heading": "T0002", "class": "OBJECT"},
     "\u5149\u660e\u5723\u529f": {"name": "\u5149\u660e\u5723\u529f", "display": "\u707c\u70ed\u7684\u6fc0\u5149", "handle": "e46c5f96346ce", "heading": "T0003", "class": "OBJECT"},
@@ -75,13 +74,9 @@
     "\u6797\u5317": {"name": "\u6797\u5317", "display": "\u6797\u5317", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
     "\u7075\u513f": {"name": "\u7075\u513f", "display": "\u7075\u513f", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
     "\u5927\u6b63\u5b97": {"name": "\u5927\u6b63\u5b97", "display": "\u5927\u6b63\u5b97", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
-    "\u9b42\u795e": {"name": "\u9b42\u795e", "display": "\u9b42\u795e", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
-    "\u6df7\u6c8c\u9634\u9633\u529f": {"name": "\u6df7\u6c8c\u9634\u9633\u529f", "display": "\u6df7\u6c8c\u9634\u9633\u529f", "handle": "d17553bdc1c16", "heading": "T0003", "class": "CHARACTER"},
-    "\u6df7\u6c8c\u724c": {"name": "\u6df7\u6c8c\u724c", "display": "\u6df7\u6c8c\u724c", "handle": "d17553bdc1c16", "heading": "T0003", "class": "CHARACTER"},
-    "\u8679\u5438\u8bc0": {"name": "\u8679\u5438\u8bc0", "display": "\u8679\u5438\u8bc0", "handle": "d17553bdc1c16", "heading": "T0003", "class": "CHARACTER"},
-    "\u9634\u9633\u624b": {"name": "\u9634\u9633\u624b", "display": "\u9634\u9633\u624b", "handle": "d17553bdc1c16", "heading": "T0003", "class": "CHARACTER"},
-    "\u5218\u5b87": {"name": "\u5218\u5b87", "display": "\u5218\u5b87", "handle": "d17553bdc1c16", "heading": "T0005", "class": "CHARACTER"},
-    "\u90dd\u5e05": {"name": "\u90dd\u5e05", "display": "\u90dd\u5e05", "handle": "d17553bdc1c16", "heading": "T0006", "class": "CHARACTER"},
+    "\u6df7\u6c8c\u9634\u9633\u529f": {"name": "\u6df7\u6c8c\u9634\u9633\u529f", "display": "\u6df7\u6c8c\u9634\u9633\u529f", "handle": "e46c5f96346ce", "heading": "T0010", "class": "OBJECT"},
+    "\u6df7\u6c8c\u724c": {"name": "\u6df7\u6c8c\u724c", "display": "\u6df7\u6c8c\u724c", "handle": "e46c5f96346ce", "heading": "T0010", "class": "OBJECT"},
+    "\u8679\u5438\u8bc0": {"name": "\u8679\u5438\u8bc0", "display": "\u8679\u5438\u8bc0", "handle": "e46c5f96346ce", "heading": "T0010", "class": "OBJECT"},
     "\u51ef\u5c14\u65af\uff0d\u5c24\u5229\u4e4c\u65af": {"name": "\u51ef\u5c14\u65af\uff0d\u5c24\u5229\u4e4c\u65af", "display": "\u51ef\u5c14\u65af\uff0d\u5c24\u5229\u4e4c\u65af", "handle": "b7996b9acf7b2", "heading": "T0001", "class": "CHARACTER"},
     "\u5f7c\u5f97\uff0d\u5c24\u5229\u4e4c\u65af": {"name": "\u5f7c\u5f97\uff0d\u5c24\u5229\u4e4c\u65af", "display": "\u5f7c\u5f97\uff0d\u5c24\u5229\u4e4c\u65af", "handle": "b7996b9acf7b2", "heading": "T0002", "class": "CHARACTER"},
     "\u5357\u5e0c": {"name": "\u5357\u5e0c", "display": "\u5357\u5e0c", "handle": "b7996b9acf7b2", "heading": "T0003", "class": "CHARACTER"},
@@ -142,7 +137,7 @@
     "\u6770\u4eba\uff0d\u672c\u660e\u8bfa": {"name": "\u6770\u4eba\uff0d\u672c\u660e\u8bfa", "display": "\u6770\u4eba\uff0d\u672c\u660e\u8bfa", "handle": "421955c6c28e5", "heading": "T0003", "class": "CHARACTER"},
     "\u514b\u65af\uff0d\u672c\u660e\u8bfa": {"name": "\u514b\u65af\uff0d\u672c\u660e\u8bfa", "display": "\u514b\u65af\uff0d\u672c\u660e\u8bfa", "handle": "421955c6c28e5", "heading": "T0003", "class": "CHARACTER"},
     "\u963f\u66fc\u8fbe": {"name": "\u963f\u66fc\u8fbe", "display": "\u963f\u66fc\u8fbe", "handle": "421955c6c28e5", "heading": "T0003", "class": "CHARACTER"},
-    "\u4f0f\u65af\u6cf0": {"name": "\u4f0f\u65af\u6cf0", "display": "\u4f0f\u65af\u6cf0", "handle": "6f48b732a6fb0", "heading": "T0003", "class": "CHARACTER"},
+    "\u4f0f\u65af\u6cf0": {"name": "\u4f0f\u65af\u6cf0", "display": "\u4f0f\u65af\u6cf0", "handle": "421955c6c28e5", "heading": "T0003", "class": "CHARACTER"},
     "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3": {"name": "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3", "display": "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3", "handle": "26c30299e77d0", "heading": "T0001", "class": "CHARACTER"},
     "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4": {"name": "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4", "display": "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4", "handle": "26c30299e77d0", "heading": "T0001", "class": "CHARACTER"},
     "\u5e93\u6d1b": {"name": "\u5e93\u6d1b", "display": "\u5e93\u6d1b", "handle": "26c30299e77d0", "heading": "T0002", "class": "CHARACTER"},
@@ -196,21 +191,43 @@
     "\u50e7\u6b63": {"name": "\u50e7\u6b63", "display": "\u50e7\u6b63", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
     "\u79c3\u8c22": {"name": "\u79c3\u8c22", "display": "\u79c3\u8c22", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
     "\u8d6b\u8138": {"name": "\u8d6b\u8138", "display": "\u8d6b\u8138", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
-    "\u58a8\u767d": {"name": "\u58a8\u767d", "display": "\u58a8\u767d", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"}
+    "\u58a8\u767d": {"name": "\u58a8\u767d", "display": "\u58a8\u767d", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
+    "\u751f\u7075\u8840\u888d": {"name": "\u751f\u7075\u8840\u888d", "display": "\u751f\u7075\u8840\u888d", "handle": "12236a335e948", "heading": "T0001", "class": "OBJECT"},
+    "\u82cf\u514b": {"name": "\u82cf\u514b", "display": "\u82cf\u514b", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u8fbe\u8fbe": {"name": "\u8fbe\u8fbe", "display": "\u8fbe\u8fbe", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u80af\u5c3c\u7279": {"name": "\u80af\u5c3c\u7279", "display": "\u80af\u5c3c\u7279", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u9634\u9633\u624b": {"name": "\u9634\u9633\u624b", "display": "\u9634\u9633\u624b", "handle": "e46c5f96346ce", "heading": "T0010", "class": "OBJECT"},
+    "\u6797\u9053\u7384": {"name": "\u6797\u9053\u7384", "display": "\u6797\u9053\u7384", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u5218\u742a": {"name": "\u5218\u742a", "display": "\u79d8\u4e66", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u5f20\u4f2f\u6d9b": {"name": "\u5f20\u4f2f\u6d9b", "display": "\u603b\u7ecf\u7406\u3002", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u5468\u6e90": {"name": "\u5468\u6e90", "display": "\u4eba\u4e8b\u7ecf\u7406", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u90d1\u65cb": {"name": "\u90d1\u65cb", "display": "\u8d22\u52a1\u7ecf\u7406\u3002", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u6768\u656c\u5b9c": {"name": "\u6768\u656c\u5b9c", "display": "\u8001\u5a46", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u5b50\u4edf": {"name": "\u5b50\u4edf", "display": "\u6559\u5e08", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"},
+    "\u7d22\u9ed8": {"name": "\u7d22\u9ed8", "display": "\u7d22\u9ed8", "handle": "d17553bdc1c16", "heading": "T0001", "class": "CHARACTER"}
   },
   "novelWriter.itemIndex": {
     "a93a2fe54b336": {
       "T0001": {
-        "meta": {"level": "H1", "title": "BOSS", "line": 24, "tag": "", "counts": [4, 1, 0]}
+        "meta": {"level": "H1", "title": "\u4e3b\u7ebf", "line": 1, "tag": "", "counts": [2, 1, 0]}
       },
       "T0002": {
-        "meta": {"level": "H2", "title": "\u5f53\u524d\u60c5\u51b5", "line": 27, "tag": "", "counts": [4, 1, 0]}
+        "meta": {"level": "H2", "title": "\u80cc\u666f", "line": 2, "tag": "", "counts": [59, 2, 1]}
       },
       "T0003": {
-        "meta": {"level": "H2", "title": "\u5267\u60c5\u53d1\u5c55", "line": 30, "tag": "", "counts": [4, 1, 0]}
+        "meta": {"level": "H1", "title": "\u6076\u795e", "line": 5, "tag": "", "counts": [2, 1, 0]}
       },
       "T0004": {
-        "meta": {"level": "H1", "title": "\u652f\u7ebf", "line": 36, "tag": "", "counts": [2, 1, 0]}
+        "meta": {"level": "H2", "title": "\u80fd\u529b", "line": 6, "tag": "", "counts": [97, 5, 1]}
+      },
+      "T0005": {
+        "meta": {"level": "H4", "title": "\u5316\u8eab\u795e\u660e\u4f7f\u8005\u3002", "line": 14, "tag": "", "counts": [100, 4, 1]}
+      },
+      "T0006": {
+        "meta": {"level": "H4", "title": "\u5316\u8eab\u4e3a\u8c0b\u7565\u5bb6", "line": 19, "tag": "", "counts": [57, 2, 1]}
+      },
+      "T0007": {
+        "meta": {"level": "H4", "title": "\u5316\u8eab\u4e3a\u6551\u4e16\u8005", "line": 22, "tag": "", "counts": [45, 2, 1]}
       }
     },
     "3cd2bc0f3f220": {
@@ -226,34 +243,34 @@
         "meta": {"level": "H2", "title": "\u80cc\u666f", "line": 2, "tag": "", "counts": [127, 5, 2]}
       },
       "T0003": {
-        "meta": {"level": "H2", "title": "\u4eba\u7269", "line": 9, "tag": "\u963f\u4f11", "counts": [107, 8, 3]}
+        "meta": {"level": "H2", "title": "\u4eba\u7269", "line": 9, "tag": "\u82cf\u514b", "counts": [107, 8, 3]}
       },
       "T0004": {
-        "meta": {"level": "H2", "title": "\u5267\u60c5", "line": 28, "tag": "", "counts": [440, 12, 1]}
+        "meta": {"level": "H2", "title": "\u5267\u60c5", "line": 28, "tag": "", "counts": [433, 12, 2]}
       },
       "T0005": {
-        "meta": {"level": "H3", "title": "\u8054\u519b\u56f4\u653b", "line": 44, "tag": "", "counts": [4, 1, 0]}
+        "meta": {"level": "H3", "title": "\u8054\u519b\u56f4\u653b", "line": 45, "tag": "", "counts": [4, 1, 0]}
       },
       "T0006": {
-        "meta": {"level": "H3", "title": "\u7cbe\u6cd5\u53cd\u6c34", "line": 47, "tag": "", "counts": [217, 7, 1]}
+        "meta": {"level": "H3", "title": "\u7cbe\u6cd5\u53cd\u6c34", "line": 48, "tag": "", "counts": [217, 7, 1]}
       },
       "T0007": {
-        "meta": {"level": "H3", "title": "\u4eba\u7c7b\u8054\u519b\u5df2\u5230", "line": 56, "tag": "", "counts": [185, 6, 1]}
+        "meta": {"level": "H3", "title": "\u4eba\u7c7b\u8054\u519b\u5df2\u5230", "line": 57, "tag": "", "counts": [185, 6, 1]}
       },
       "T0008": {
-        "meta": {"level": "H3", "title": "\u7537\u4e3b", "line": 63, "tag": "", "counts": [105, 7, 2]}
+        "meta": {"level": "H3", "title": "\u7537\u4e3b", "line": 64, "tag": "", "counts": [105, 7, 2]}
       },
       "T0009": {
-        "meta": {"level": "H3", "title": "\u8fbe\u6210\u5408\u4f5c", "line": 72, "tag": "", "counts": [106, 4, 3]}
+        "meta": {"level": "H3", "title": "\u8fbe\u6210\u5408\u4f5c", "line": 73, "tag": "", "counts": [106, 4, 3]}
       },
       "T0010": {
-        "meta": {"level": "H3", "title": "\u88ab\u6293", "line": 79, "tag": "", "counts": [214, 8, 2]}
+        "meta": {"level": "H3", "title": "\u88ab\u6293", "line": 80, "tag": "", "counts": [214, 8, 2]}
       },
       "T0011": {
-        "meta": {"level": "H3", "title": "\u60f3\u5bb6", "line": 89, "tag": "", "counts": [24, 2, 1]}
+        "meta": {"level": "H3", "title": "\u60f3\u5bb6", "line": 90, "tag": "", "counts": [24, 2, 1]}
       },
       "T0012": {
-        "meta": {"level": "H3", "title": "\u518d\u6b21\u5524\u795e", "line": 93, "tag": "", "counts": [14, 3, 1]}
+        "meta": {"level": "H3", "title": "\u518d\u6b21\u5524\u795e", "line": 94, "tag": "", "counts": [14, 3, 1]}
       }
     },
     "716a78b0407f9": {
@@ -331,7 +348,7 @@
         "meta": {"level": "H2", "title": "\u6df7\u6c8c\u9634\u9633\u529f", "line": 137, "tag": "\u5316\u9634\u9633", "counts": [66, 10, 2]}
       },
       "T0010": {
-        "meta": {"level": "H2", "title": "\u56db\u715e\u6218\u94e0", "line": 157, "tag": "\u6e05\u5e73\u4e50", "counts": [1437, 94, 25]},
+        "meta": {"level": "H2", "title": "\u56db\u715e\u6218\u94e0", "line": 157, "tag": "\u9634\u9633\u624b", "counts": [1507, 98, 26]},
         "refs": {"\u6781\u5bd2\u62a4\u8eab\u6c14": "@mention", "\u759a\u6094\u6218\u6c14": "@mention", "\u6bd2\u6028\u4e4b\u523a": "@mention", "\u6012\u6d77\u6068\u6d9b": "@mention", "\u9b42\u7206": "@mention", "\u8fbe\u5c14\uff0d\u6d1b\u4e39\u514b": "@mention"},
         "story.skill": "\u6781\u5bd2\u62a4\u8eab\u6c14\uff0c\u759a\u6094\u6218\u6c14",
         "story.background": "\u751f\u6548\u65f6\u53d1\u51fa\u7eff\u8272\u5149\u8292\n\n\u751f\u6548\u65f6\u773c\u775b\u6709\u84dd\u5149\uff0c\u4e00\u9053\u84dd\u8272\u67d4\u5149\u4ece\u5979\u9ed1\u8272\u7684\u77b3\u5b54\u4e0b\u6d41\u8fc7\uff0c\u4f3c\u662f\u9ed1\u8272\u7684\u6708\u4eae\u60ac\u6d6e\u5728\u84dd\u8272\u7684\u6cb3\u6c34\u4e4b\u4e0a\u3002\n\n\u4e00\u5e74\u53ea\u80fd\u7528\u4e00\u6b21\u3002\u9700\u8981\u4e00\u5e74\u7684\u65f6\u95f4\u5145\u80fd\u3002"
@@ -407,7 +424,7 @@
     },
     "12236a335e948": {
       "T0001": {
-        "meta": {"level": "H1", "title": "\u7269\u54c1", "line": 1, "tag": "\u51fa\u68a6\u6743\u6756", "counts": [180, 22, 7]}
+        "meta": {"level": "H1", "title": "\u7269\u54c1", "line": 1, "tag": "\u751f\u7075\u8840\u888d", "counts": [221, 24, 8]}
       }
     },
     "4fb9b628f1caa": {
@@ -432,26 +449,12 @@
     },
     "d17553bdc1c16": {
       "T0001": {
-        "meta": {"level": "H1", "title": "\u4e3b\u89d2", "line": 1, "tag": "\u9b42\u795e", "counts": [19, 5, 2]}
+        "meta": {"level": "H1", "title": "\u4e3b\u89d2", "line": 1, "tag": "\u7d22\u9ed8", "counts": [529, 14, 8]}
       },
       "T0002": {
-        "meta": {"level": "H2", "title": "\u6280\u80fd", "line": 12, "tag": "", "counts": [115, 6, 2]}
-      },
-      "T0003": {
-        "meta": {"level": "H2", "title": "\u6df7\u6c8c\u9634\u9633\u529f", "line": 21, "tag": "\u9634\u9633\u624b", "counts": [424, 22, 5]},
+        "meta": {"level": "H2", "title": "\u6280\u80fd", "line": 30, "tag": "", "counts": [190, 12, 2]},
         "refs": {"\u9b54\u738b\u963f\u4e39": "@mention"},
         "story.background": "\u901a\u8fc7\u5438\u98df\u9b54\u529b\u4e3a\u751f\uff0c\u559c\u6b22\u4e0e\u9b54\u529b\u7eaf\u6d01\u5f3a\u5927\u7684\u4eba\u3002"
-      },
-      "T0004": {
-        "meta": {"level": "H1", "title": "\u914d\u89d2", "line": 59, "tag": "", "counts": [2, 1, 0]}
-      },
-      "T0005": {
-        "meta": {"level": "H2", "title": "\u5218\u5b87", "line": 60, "tag": "\u5218\u5b87", "counts": [18, 3, 1]},
-        "refs": {"\u767e\u517d\u53d8": "@object", "\u4e0d\u5760\u8f6e\u56de": "@object"}
-      },
-      "T0006": {
-        "meta": {"level": "H2", "title": "\u90dd\u5e05", "line": 67, "tag": "\u90dd\u5e05", "counts": [33, 3, 1]},
-        "refs": {"\u4e0d\u706d\u5929\u9b54\u529f": "@object", "\u75af\u9b54\u6218\u94e0": "@object"}
       }
     },
     "b7996b9acf7b2": {
@@ -1023,6 +1026,22 @@
     "3661687cd4370": {
       "T0000": {
         "meta": {"level": "H0", "title": "", "line": 0, "tag": "", "counts": [0, 0, 0]}
+      }
+    },
+    "aa0ad0335384e": {
+      "T0001": {
+        "meta": {"level": "H1", "title": "\u671b\u8fbe\u6751", "line": 1, "tag": "", "counts": [69, 3, 1]}
+      }
+    },
+    "01a0b0ec5251a": {
+      "T0001": {
+        "meta": {"level": "H1", "title": "\u7b2c\u4e8c\u5377\u57ce\u5e02", "line": 1, "tag": "", "counts": [5, 1, 0]}
+      },
+      "T0002": {
+        "meta": {"level": "H2", "title": "\u80cc\u666f", "line": 3, "tag": "", "counts": [31, 2, 1]}
+      },
+      "T0003": {
+        "meta": {"level": "H2", "title": "\u6d41\u7a0b", "line": 6, "tag": "", "counts": [770, 26, 11]}
       }
     }
   }
