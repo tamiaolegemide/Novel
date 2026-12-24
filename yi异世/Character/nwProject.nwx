@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-12-18 16:38:22">
-  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="132" autoCount="3033" editTime="1476819" indexRevision="3759">
+<novelWriterXML appVersion="26.2.3" hexVersion="0x260203f0" fileVersion="1.6" fileRevision="0" timeStamp="2026-12-24 14:34:37">
+  <project id="5a9f848a-4f51-4081-bed7-a149217dac4a" saveCount="135" autoCount="3488" editTime="1543538" indexRevision="4306">
     <name>YIshijie</name>
     <author />
   </project>
@@ -9,7 +9,7 @@
     <language>en_US</language>
     <spellChecking auto="no">None</spellChecking>
     <projectTarget date="None" last="0" mode="words">0</projectTarget>
-    <dailyTarget auto="no" last="0" date="2026-12-18">0</dailyTarget>
+    <dailyTarget auto="no" last="0" date="2026-12-24">0</dailyTarget>
     <targetSkipRoots />
     <lastHandle>
       <entry key="editor">f88a79fa8fea6</entry>
@@ -25,13 +25,13 @@
       <entry key="s2032ea" count="0" color="green" shape="STAR">Finished</entry>
     </status>
     <importance>
-      <entry key="id255c4" count="96" color="purple" shape="SQUARE">New</entry>
+      <entry key="id255c4" count="97" color="purple" shape="SQUARE">New</entry>
       <entry key="i9b84ff" count="0" color="purple" shape="BLOCK_2">Minor</entry>
       <entry key="ia354df" count="0" color="purple" shape="BLOCK_3">Major</entry>
       <entry key="i1969a5" count="0" color="purple" shape="BLOCK_4">Main</entry>
     </importance>
   </settings>
-  <content items="98" novelWords="68" notesWords="938" novelChars="830" notesChars="11640">
+  <content items="99" novelWords="68" notesWords="975" novelChars="830" notesChars="12187">
     <item handle="e6821628afafd" parent="None" root="e6821628afafd" order="0" type="ROOT" class="NOVEL">
       <meta expanded="no" />
       <name status="s0caabc" import="id255c4">Novel</name>
@@ -53,12 +53,16 @@
       <name status="s0caabc" import="id255c4">场景</name>
     </item>
     <item handle="f88a79fa8fea6" parent="1a1234550a869" root="c8e5ef1dfe437" order="0" type="FILE" class="PLOT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="1560" wordCount="66" paraCount="19" cursorPos="756" />
-      <name status="s0caabc" import="id255c4" active="yes">第一卷城堡篇</name>
+      <meta expanded="no" heading="H1" charCount="1169" wordCount="60" paraCount="26" cursorPos="233" />
+      <name status="s0caabc" import="id255c4" active="yes">第一卷血王城</name>
     </item>
     <item handle="01a0b0ec5251a" parent="1a1234550a869" root="c8e5ef1dfe437" order="1" type="FILE" class="PLOT" layout="NOTE">
       <meta expanded="no" heading="H1" charCount="806" wordCount="29" paraCount="12" cursorPos="111" />
       <name status="s0caabc" import="id255c4" active="yes">第二卷城市</name>
+    </item>
+    <item handle="b63021d930166" parent="1a1234550a869" root="c8e5ef1dfe437" order="2" type="FILE" class="PLOT" layout="NOTE">
+      <meta expanded="no" heading="H1" charCount="67" wordCount="3" paraCount="1" cursorPos="72" />
+      <name status="s0caabc" import="id255c4" active="yes">Pov</name>
     </item>
     <item handle="5d686a8473f34" parent="None" root="5d686a8473f34" order="2" type="ROOT" class="OBJECT">
       <meta expanded="yes" />
@@ -85,7 +89,7 @@
       <name status="s0caabc" import="id255c4" active="yes">医学</name>
     </item>
     <item handle="8f7cd25611da9" parent="5d686a8473f34" root="5d686a8473f34" order="4" type="FILE" class="OBJECT" layout="NOTE">
-      <meta expanded="no" heading="H1" charCount="341" wordCount="57" paraCount="8" cursorPos="177" />
+      <meta expanded="no" heading="H1" charCount="1212" wordCount="97" paraCount="37" cursorPos="17" />
       <name status="s0caabc" import="id255c4" active="yes">建制级</name>
     </item>
     <item handle="995c2359f7110" parent="5d686a8473f34" root="5d686a8473f34" order="5" type="FILE" class="OBJECT" layout="NOTE">

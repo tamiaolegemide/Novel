@@ -6,8 +6,9 @@ File Name                 Class      Layout    Document Label
 -------------------------------------------------------------
 content/a93a2fe54b336.md  PLOT       NOTE      故事线索
 content/3cd2bc0f3f220.md  PLOT       NOTE      世界规则
-content/f88a79fa8fea6.md  PLOT       NOTE      第一卷城堡篇
+content/f88a79fa8fea6.md  PLOT       NOTE      第一卷血王城
 content/01a0b0ec5251a.md  PLOT       NOTE      第二卷城市
+content/b63021d930166.md  PLOT       NOTE      Pov
 content/716a78b0407f9.md  OBJECT     NOTE      魔法元素
 content/36a501374a037.md  OBJECT     NOTE      Job
 content/e46c5f96346ce.md  OBJECT     NOTE      武功与诅咒
