@@ -1,22 +1,21 @@
 {
   "novelWriter.meta": {
     "version": "0x260203f0",
-    "timestamp": "2026-12-24 14:34:37",
-    "revision": 4306
+    "timestamp": "2026-12-30 16:44:40",
+    "revision": 5515
   },
   "novelWriter.tagsIndex": {
-    "\u4e54\u592b": {"name": "\u4e54\u592b", "display": "\u4e54\u592b", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u96f7\u5229": {"name": "\u96f7\u5229", "display": "\u96f7\u5229", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u72d0\u9f99": {"name": "\u72d0\u9f99", "display": "\u72d0\u9f99", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u660a\u5929": {"name": "\u660a\u5929", "display": "\u660a\u5929", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u5df4\u5c14\u8fbe\u5179": {"name": "\u5df4\u5c14\u8fbe\u5179", "display": "\u5df4\u5c14\u8fbe\u5179", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b": {"name": "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b", "display": "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
+    "\u4e54\u592b": {"name": "\u4e54\u592b", "display": "\u4e54\u592b", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u96f7\u5229": {"name": "\u96f7\u5229", "display": "\u96f7\u5229", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u72d0\u9f99": {"name": "\u72d0\u9f99", "display": "\u72d0\u9f99", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u660a\u5929": {"name": "\u660a\u5929", "display": "\u660a\u5929", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u5df4\u5c14\u8fbe\u5179": {"name": "\u5df4\u5c14\u8fbe\u5179", "display": "\u5df4\u5c14\u8fbe\u5179", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
+    "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b": {"name": "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b", "display": "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b", "handle": "f88a79fa8fea6", "heading": "T0003", "class": "PLOT"},
     "\u4f9d\u514b\u8fbe\u5c14": {"name": "\u4f9d\u514b\u8fbe\u5c14", "display": "\u4f9d\u514b\u8fbe\u5c14", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
     "\u963f\u871c\u62c9": {"name": "\u963f\u871c\u62c9", "display": "\u963f\u871c\u62c9", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
     "\u8fbe\u8fbe": {"name": "\u8fbe\u8fbe", "display": "\u8fbe\u8fbe", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
     "\u514b\u4e00\u4fee\u65af": {"name": "\u514b\u4e00\u4fee\u65af", "display": "\u514b\u4e00\u4fee\u65af", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
     "\u80af\u5c3c\u7279": {"name": "\u80af\u5c3c\u7279", "display": "\u80af\u5c3c\u7279", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
-    "\u82cf\u514b": {"name": "\u82cf\u514b", "display": "\u82cf\u514b", "handle": "f88a79fa8fea6", "heading": "T0007", "class": "PLOT"},
     "\u6f06\u9ed1\u7384\u6c14": {"name": "\u6f06\u9ed1\u7384\u6c14", "display": "\u62f3\u5982\u9ed1\u94c1", "handle": "e46c5f96346ce", "heading": "T0002", "class": "OBJECT"},
     "\u5317\u8499\u96ea\u8c61\u529f": {"name": "\u5317\u8499\u96ea\u8c61\u529f", "display": "\u8033\uff0c\u7259\uff0c\u8e44\uff0c\u5634\uff0c\u5c3e\uff0c\u76ae\u3002", "handle": "e46c5f96346ce", "heading": "T0002", "class": "OBJECT"},
     "\u5149\u660e\u5723\u529f": {"name": "\u5149\u660e\u5723\u529f", "display": "\u707c\u70ed\u7684\u6fc0\u5149", "handle": "e46c5f96346ce", "heading": "T0003", "class": "OBJECT"},
@@ -160,7 +159,7 @@
     "\u4f0f\u65af\u6cf0": {"name": "\u4f0f\u65af\u6cf0", "display": "\u4f0f\u65af\u6cf0", "handle": "6f48b732a6fb0", "heading": "T0003", "class": "CHARACTER"},
     "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3": {"name": "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3", "display": "\u5fb7\u5c14\u65af\uff0d\u5df4\u683c\u90a3", "handle": "26c30299e77d0", "heading": "T0001", "class": "CHARACTER"},
     "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4": {"name": "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4", "display": "\u970d\u5c14\uff0d\u54e5\u62ff\u5df4", "handle": "26c30299e77d0", "heading": "T0001", "class": "CHARACTER"},
-    "\u5e93\u6d1b": {"name": "\u5e93\u6d1b", "display": "\u5e93\u6d1b", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
+    "\u5e93\u6d1b": {"name": "\u5e93\u6d1b", "display": "\u5e93\u6d1b", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
     "\u6469\u91cc\u6469\u91cc\u5c0f\u9547": {"name": "\u6469\u91cc\u6469\u91cc\u5c0f\u9547", "display": "\u6469\u91cc\u6469\u91cc\u5c0f\u9547", "handle": "0511d10ef6687", "heading": "T0001", "class": "CHARACTER"},
     "\u7f57\u53f8\u57ce": {"name": "\u7f57\u53f8\u57ce", "display": "\u7f57\u53f8\u57ce", "handle": "f47a7b5623f62", "heading": "T0001", "class": "CHARACTER"},
     "\u683c\u91cc\u5e03\u5730\u533a": {"name": "\u683c\u91cc\u5e03\u5730\u533a", "display": "\u683c\u91cc\u5e03\u5730\u533a", "handle": "1b36cba46fc4b", "heading": "T0001", "class": "CHARACTER"},
@@ -212,14 +211,16 @@
     "\u79c3\u8c22": {"name": "\u79c3\u8c22", "display": "\u79c3\u8c22", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
     "\u8d6b\u8138": {"name": "\u8d6b\u8138", "display": "\u8d6b\u8138", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
     "\u58a8\u767d": {"name": "\u58a8\u767d", "display": "\u58a8\u767d", "handle": "dc114f92a1b46", "heading": "T0002", "class": "CHARACTER"},
-    "\u521a\u5c9a": {"name": "\u521a\u5c9a", "display": "\u521a\u5c9a", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
+    "\u521a\u5c9a": {"name": "\u521a\u5c9a", "display": "\u521a\u5c9a", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
     "\u5df4\u8482": {"name": "\u5df4\u8482", "display": "\u5df4\u8482", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
     "\u54c8\u5df4\u65af": {"name": "\u54c8\u5df4\u65af", "display": "\u54c8\u5df4\u65af", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u5df4\u91d1\u65af": {"name": "\u5df4\u91d1\u65af", "display": "\u5df4\u91d1\u65af", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
+    "\u5df4\u91d1\u65af": {"name": "\u5df4\u91d1\u65af", "display": "\u5df4\u91d1\u65af", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
     "\u7518\u9053\u592b": {"name": "\u7518\u9053\u592b", "display": "\u5927\u6cd5\u5e08", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u9a6c\u8482": {"name": "\u9a6c\u8482", "display": "\u9a6c\u8482", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u9a6c\u5c14\u79d1\u592b": {"name": "\u9a6c\u5c14\u79d1\u592b", "display": "\u4eba\u7c7b\u8054\u519b\u7edf\u5e05", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
-    "\u54c8\u5df4\u8036": {"name": "\u54c8\u5df4\u8036", "display": "\u54c8\u5df4\u8036", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"}
+    "\u9a6c\u8482": {"name": "\u9a6c\u8482", "display": "\u9a6c\u8482", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
+    "\u9a6c\u5c14\u79d1\u592b": {"name": "\u9a6c\u5c14\u79d1\u592b", "display": "\u4eba\u7c7b\u8054\u519b\u7edf\u5e05\uff0c\u4e1c\u83b1\u56fd\u5a01\u6b66\u519b\u6307\u6325\u4f7f\u3002", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
+    "\u54c8\u5df4\u8036": {"name": "\u54c8\u5df4\u8036", "display": "\u54c8\u5df4\u8036", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"},
+    "### \u9ea6\u8fea\u6587": {"name": "### \u9ea6\u8fea\u6587", "display": "\u5927\u6cd5\u5e08", "handle": "f88a79fa8fea6", "heading": "T0002", "class": "PLOT"},
+    "\u9ea6\u8fea\u6587": {"name": "\u9ea6\u8fea\u6587", "display": "\u9b54\u5bfc\u5e08", "handle": "f88a79fa8fea6", "heading": "T0004", "class": "PLOT"}
   },
   "novelWriter.itemIndex": {
     "a93a2fe54b336": {
@@ -255,28 +256,25 @@
         "meta": {"level": "H1", "title": "\u57ce\u5821\u7bc7", "line": 1, "tag": "", "counts": [3, 1, 0]}
       },
       "T0002": {
-        "meta": {"level": "H2", "title": "\u6797\u9053\u7384", "line": 2, "tag": "\u9a6c\u5c14\u79d1\u592b", "counts": [126, 14, 10]}
+        "meta": {"level": "H2", "title": "\u6797\u9053\u7384", "line": 2, "tag": "", "counts": [43, 3, 1]}
       },
       "T0003": {
-        "meta": {"level": "H2", "title": "\u80cc\u666f", "line": 40, "tag": "", "counts": [78, 3, 2]}
+        "meta": {"level": "H3", "title": "\u9b54\u4eba", "line": 6, "tag": "\u54c8\u8036\u592b-\u8d39\u5965\u591a\u7f57\u592b", "counts": [57, 7, 4]}
       },
       "T0004": {
-        "meta": {"level": "H3", "title": "\u573a\u666f\u4e00", "line": 46, "tag": "", "counts": [244, 8, 3]}
+        "meta": {"level": "H3", "title": "\u4eba\u7c7b", "line": 23, "tag": "\u9a6c\u5c14\u79d1\u592b", "counts": [131, 14, 5]}
       },
       "T0005": {
-        "meta": {"level": "H3", "title": "\u573a\u666f\u4e8c", "line": 58, "tag": "", "counts": [121, 5, 1]}
+        "meta": {"level": "H2", "title": "\u80cc\u666f", "line": 51, "tag": "", "counts": [71, 3, 2]}
       },
       "T0006": {
-        "meta": {"level": "H3", "title": "\u573a\u666f\u4e09", "line": 66, "tag": "", "counts": [383, 13, 5]}
+        "meta": {"level": "H3", "title": "\u573a\u666f\u4e00", "line": 56, "tag": "", "counts": [176, 6, 2]}
       },
       "T0007": {
-        "meta": {"level": "H2", "title": "\u4eba\u7269", "line": 90, "tag": "\u82cf\u514b", "counts": [107, 8, 3]}
+        "meta": {"level": "H3", "title": "\u573a\u666f\u4e8c", "line": 65, "tag": "", "counts": [640, 13, 4]}
       },
       "T0008": {
-        "meta": {"level": "H2", "title": "\u5267\u60c5", "line": 109, "tag": "", "counts": [2, 1, 0]}
-      },
-      "T0009": {
-        "meta": {"level": "H3", "title": "\u7537\u4e3b", "line": 115, "tag": "", "counts": [105, 7, 2]}
+        "meta": {"level": "H3", "title": "\u573a\u666f\u4e09", "line": 84, "tag": "", "counts": [97, 4, 1]}
       }
     },
     "01a0b0ec5251a": {
@@ -416,7 +414,7 @@
         "meta": {"level": "H1", "title": "\u5efa\u5236", "line": 2, "tag": "", "counts": [2, 1, 0]}
       },
       "T0002": {
-        "meta": {"level": "H2", "title": "\u6cd5\u5e08", "line": 4, "tag": "\u9547\u65b9-", "counts": [12, 5, 1]}
+        "meta": {"level": "H2", "title": "\u6cd5\u5e08", "line": 4, "tag": "\u9547\u65b9-", "counts": [14, 5, 1]}
       },
       "T0003": {
         "meta": {"level": "H3", "title": "\u5b88\u571f\u5b89\u6c11\u7c7b\uff08\u9002\u5408\u9547\u5b88\u8fb9\u7586\u3001\u62b5\u5fa1\u5916\u654c\u7684\u6b66\u5c06\uff09", "line": 16, "tag": "", "counts": [251, 9, 8]}
@@ -1067,7 +1065,7 @@
     },
     "b63021d930166": {
       "T0001": {
-        "meta": {"level": "H1", "title": "Pov", "line": 1, "tag": "", "counts": [67, 3, 1]}
+        "meta": {"level": "H1", "title": "Pov", "line": 1, "tag": "", "counts": [155, 9, 4]}
       }
     }
   }
